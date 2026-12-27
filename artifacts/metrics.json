@@ -1,0 +1,44 @@
+{
+  "train_rows": 2042,
+  "test_rows": 511,
+  "train_range": "2013-02-12 to 2021-01-11",
+  "test_range": "2021-01-12 to 2022-12-29",
+  "best_model": "Ridge_Regression",
+  "metrics": {
+    "Naive_Persistence": {
+      "MAE": 12.134,
+      "RMSE": 16.652,
+      "MAPE_pct": 0.673,
+      "R2": 0.9477,
+      "Directional_Accuracy_pct": 1.37
+    },
+    "Ridge_Regression": {
+      "MAE": 12.206,
+      "RMSE": 16.66,
+      "MAPE_pct": 0.677,
+      "R2": 0.9477,
+      "Directional_Accuracy_pct": 52.45
+    },
+    "Random_Forest": {
+      "MAE": 17.254,
+      "RMSE": 22.492,
+      "MAPE_pct": 0.968,
+      "R2": 0.9047,
+      "Directional_Accuracy_pct": 52.25
+    },
+    "Gradient_Boosting": {
+      "MAE": 17.688,
+      "RMSE": 22.92,
+      "MAPE_pct": 0.992,
+      "R2": 0.901,
+      "Directional_Accuracy_pct": 51.66
+    },
+    "XGBoost": {
+      "MAE": 15.438,
+      "RMSE": 20.576,
+      "MAPE_pct": 0.862,
+      "R2": 0.9202,
+      "Directional_Accuracy_pct": 51.27
+    }
+  }
+}
